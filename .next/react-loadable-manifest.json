@@ -1,0 +1,28 @@
+{
+  "node_modules\\@vis.gl\\react-mapbox\\dist\\components\\map.js -> mapbox-gl": {
+    "id": "node_modules\\@vis.gl\\react-mapbox\\dist\\components\\map.js -> mapbox-gl",
+    "files": [
+      "static/chunks/_app-pages-browser_node_modules_mapbox-gl_dist_mapbox-gl_js.js"
+    ]
+  },
+  "node_modules\\next\\dist\\client\\components\\react-dev-overlay\\internal\\helpers\\use-websocket.js -> @vercel/turbopack-ecmascript-runtime/browser/dev/hmr-client/hmr-client.ts": {
+    "id": "node_modules\\next\\dist\\client\\components\\react-dev-overlay\\internal\\helpers\\use-websocket.js -> @vercel/turbopack-ecmascript-runtime/browser/dev/hmr-client/hmr-client.ts",
+    "files": [
+      "static/chunks/_app-pages-browser_node_modules_next_dist_client_dev_noop-turbopack-hmr_js.js"
+    ]
+  },
+  "src\\components\\IndexPage.tsx -> ./MiniMap": {
+    "id": "src\\components\\IndexPage.tsx -> ./MiniMap",
+    "files": [
+      "static/css/_app-pages-browser_src_components_MiniMap_tsx.css",
+      "static/chunks/_app-pages-browser_src_components_MiniMap_tsx.js"
+    ]
+  },
+  "src\\components\\IndexPage.tsx -> ./TacticalMapClient": {
+    "id": "src\\components\\IndexPage.tsx -> ./TacticalMapClient",
+    "files": [
+      "static/css/_app-pages-browser_src_components_TacticalMapClient_tsx.css",
+      "static/chunks/_app-pages-browser_src_components_TacticalMapClient_tsx.js"
+    ]
+  }
+}
